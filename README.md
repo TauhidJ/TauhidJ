@@ -21,7 +21,7 @@
 
 ## 🧑‍💻 About Me
 
-<img align="right" src="https://raw.githubusercontent.com/TauhidJ/Portfolio3/master/dev-illustration.gif" width="280" alt="Developer desk illustration" />
+<img align="right" src="https://raw.githubusercontent.com/TauhidJ/Portfolio3/master/dev-illustration.gif" width="400" alt="Developer desk illustration" />
 
 ```csharp
 public class Tauhid : SoftwareEngineer
@@ -147,8 +147,74 @@ public class Tauhid : SoftwareEngineer
 
 ## 📂 Open Source
 
-| Repository | Language |
-|------------|----------|
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🌐 <a href="https://github.com/TauhidJ/Portfolio3">Portfolio3</a></h4>
+      <img src="https://img.shields.io/github/languages/top/TauhidJ/Portfolio3?style=flat-square&color=7c3aed" alt="language" />
+      <img src="https://img.shields.io/github/last-commit/TauhidJ/Portfolio3?style=flat-square&color=0ea5e9&label=updated" alt="last updated" /><br><br>
+      <a href="https://github.com/TauhidJ/Portfolio3">View repository →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h4>💬 <a href="https://github.com/TauhidJ/GoogleChatViewer">GoogleChatViewer</a></h4>
+      <img src="https://img.shields.io/github/languages/top/TauhidJ/GoogleChatViewer?style=flat-square&color=7c3aed" alt="language" />
+      <img src="https://img.shields.io/github/last-commit/TauhidJ/GoogleChatViewer?style=flat-square&color=0ea5e9&label=updated" alt="last updated" /><br><br>
+      <a href="https://github.com/TauhidJ/GoogleChatViewer">View repository →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h4>⌨️ <a href="https://github.com/TauhidJ/TypingTestApp">TypingTestApp</a></h4>
+      <img src="https://img.shields.io/github/languages/top/TauhidJ/TypingTestApp?style=flat-square&color=7c3aed" alt="language" />
+      <img src="https://img.shields.io/github/last-commit/TauhidJ/TypingTestApp?style=flat-square&color=0ea5e9&label=updated" alt="last updated" /><br><br>
+      <a href="https://github.com/TauhidJ/TypingTestApp">View repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🛠️ <a href="https://github.com/TauhidJ/ServiceHelper">ServiceHelper</a></h4>
+      <img src="https://img.shields.io/github/languages/top/TauhidJ/ServiceHelper?style=flat-square&color=7c3aed" alt="language" />
+      <img src="https://img.shields.io/github/last-commit/TauhidJ/ServiceHelper?style=flat-square&color=0ea5e9&label=updated" alt="last updated" /><br><br>
+      <a href="https://github.com/TauhidJ/ServiceHelper">View repository →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h4>📝 <a href="https://github.com/TauhidJ/RegistrationService">RegistrationService</a></h4>
+      <img src="https://img.shields.io/github/languages/top/TauhidJ/RegistrationService?style=flat-square&color=7c3aed" alt="language" />
+      <img src="https://img.shields.io/github/last-commit/TauhidJ/RegistrationService?style=flat-square&color=0ea5e9&label=updated" alt="last updated" /><br><br>
+      <a href="https://github.com/TauhidJ/RegistrationService">View repository →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🤖 <a href="https://github.com/TauhidJ/RegistrationChatBot">RegistrationChatBot</a></h4>
+      <img src="https://img.shields.io/github/languages/top/TauhidJ/RegistrationChatBot?style=flat-square&color=7c3aed" alt="language" />
+      <img src="https://img.shields.io/github/last-commit/TauhidJ/RegistrationChatBot?style=flat-square&color=0ea5e9&label=updated" alt="last updated" /><br><br>
+      <a href="https://github.com/TauhidJ/RegistrationChatBot">View repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>📡 <a href="https://github.com/TauhidJ/SignalRApi1">SignalRApi1</a></h4>
+      <img src="https://img.shields.io/github/languages/top/TauhidJ/SignalRApi1?style=flat-square&color=7c3aed" alt="language" />
+      <img src="https://img.shields.io/github/last-commit/TauhidJ/SignalRApi1?style=flat-square&color=0ea5e9&label=updated" alt="last updated" /><br><br>
+      <a href="https://github.com/TauhidJ/SignalRApi1">View repository →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h4>📁 <a href="https://github.com/TauhidJ/ApiFileUpload">ApiFileUpload</a></h4>
+      <img src="https://img.shields.io/github/languages/top/TauhidJ/ApiFileUpload?style=flat-square&color=7c3aed" alt="language" />
+      <img src="https://img.shields.io/github/last-commit/TauhidJ/ApiFileUpload?style=flat-square&color=0ea5e9&label=updated" alt="last updated" /><br><br>
+      <a href="https://github.com/TauhidJ/ApiFileUpload">View repository →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🧪 <a href="https://github.com/TauhidJ/TauhidSampleCoreApi">TauhidSampleCoreApi</a></h4>
+      <img src="https://img.shields.io/github/languages/top/TauhidJ/TauhidSampleCoreApi?style=flat-square&color=7c3aed" alt="language" />
+      <img src="https://img.shields.io/github/last-commit/TauhidJ/TauhidSampleCoreApi?style=flat-square&color=0ea5e9&label=updated" alt="last updated" /><br><br>
+      <a href="https://github.com/TauhidJ/TauhidSampleCoreApi">View repository →</a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/TauhidJ?tab=repositories"><img src="https://img.shields.io/badge/ALL%20REPOSITORIES-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" /></a>
+</p>
+
+------------|----------|
 | [Portfolio3](https://github.com/TauhidJ/Portfolio3) | HTML / CSS / JS |
 | [GoogleChatViewer](https://github.com/TauhidJ/GoogleChatViewer) | C# |
 | [TypingTestApp](https://github.com/TauhidJ/TypingTestApp) | JavaScript |
