@@ -28,23 +28,23 @@
 ```csharp
 public class Tauhid : SoftwareEngineer
 {
-    public string   Role       => ".NET Full Stack Developer";
-    public string   Company    => "Quasar Digital Solution";
-    public int      Experience => 4; // years and counting
-    public string[] Domains    => { "Security & Authentication", "HR Tech" };
+  string   Role     => ".NET Full Stack Developer";
+  string   Company  => "Quasar Digital Solution";
+  int      Years    => 4; // years and counting
+  string[] Domains  => { "Auth", "HR Tech" };
 
-    public string[] Backend    => { "C#", "ASP.NET Core", "Web API", "MVC", "Dapper", "SignalR" };
-    public string[] Frontend   => { "Angular", "Blazor", "JavaScript" };
-    public string[] Data       => { "SQL Server" };
-    public string[] Cloud      => { "Docker", "Kubernetes", "AWS" };
+  string[] Backend  => { "C#", "ASP.NET Core", "Dapper" };
+  string[] Frontend => { "Angular", "Blazor", "JS" };
+  string[] Data     => { "SQL Server" };
+  string[] Cloud    => { "Docker", "K8s", "AWS" };
 
-    public bool     OpenToWork => true;
+  bool     Open     => true;
 }
 ```
 
 </td>
-<td width="320" valign="middle">
-<img src="https://raw.githubusercontent.com/TauhidJ/Portfolio3/master/dev-illustration.gif" width="320" alt="Developer desk illustration" />
+<td width="280" valign="middle">
+<img src="https://raw.githubusercontent.com/TauhidJ/Portfolio3/master/dev-illustration.gif" width="280" alt="Developer desk illustration" />
 </td>
 </tr>
 </table>
