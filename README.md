@@ -21,17 +21,15 @@
 
 ## 🧑‍💻 About Me
 
-<table>
-<tr>
-<td valign="top">
+<img align="right" src="https://raw.githubusercontent.com/TauhidJ/Portfolio3/master/dev-illustration.gif" width="280" alt="Developer desk illustration" />
 
 ```csharp
 public class Tauhid : SoftwareEngineer
 {
   string   Role     => ".NET Full Stack Developer";
   string   Company  => "Quasar Digital Solution";
-  int      Years    => 4; // years and counting
-  string[] Domains  => { "Auth", "HR Tech" };
+  double   Years    => 4.8; // years and counting
+  string[] Domains  => { "Auth project", "HR Tech project", "Location based project" };
 
   string[] Backend  => { "C#", "ASP.NET Core", "Dapper" };
   string[] Frontend => { "Angular", "Blazor", "JS" };
@@ -41,13 +39,6 @@ public class Tauhid : SoftwareEngineer
   bool     Open     => true;
 }
 ```
-
-</td>
-<td width="280" valign="middle">
-<img src="https://raw.githubusercontent.com/TauhidJ/Portfolio3/master/dev-illustration.gif" width="280" alt="Developer desk illustration" />
-</td>
-</tr>
-</table>
 
 - 🔐 Currently building **QKey**, a hardware security-key based authentication system, at Quasar Digital Solution
 - 👥 Building **HRMS Portal**, a Keka-style HR platform with ASP.NET Core MVC, Dapper and SQL Server
