@@ -44,7 +44,7 @@ public class Tauhid : SoftwareEngineer
 
 </td>
 <td width="320" valign="middle">
-<img src="https://raw.githubusercontent.com/TauhidJ/Portfolio3/main/assets/dev-illustration.gif" width="320" alt="Developer desk illustration" />
+<img src="https://raw.githubusercontent.com/TauhidJ/Portfolio3/master/dev-illustration.gif" width="320" alt="Developer desk illustration" />
 </td>
 </tr>
 </table>
