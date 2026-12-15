@@ -73,7 +73,7 @@ public class Tauhid : SoftwareEngineer
 | Role | Company | Period |
 |------|---------|--------|
 | 🟣 **.NET Developer** | Quasar Digital Solution | Present |
-| 🔵 **Software Engineer** | Asar Green Kabadi Pvt Ltd | Jun 2023 – [end date] |
+| 🔵 **Software Engineer** | Asar Green.K Pvt Ltd | Jun 2023 – August 2025 |
 | 🟢 **Dotnet Developer** | Shreejee Infosolution | Feb 2023 – Jun 2023 |
 | 🟠 **Dotnet Developer** | MoreYeahs | Jan 2022 – Feb 2023 |
 
