@@ -231,7 +231,15 @@ public class Tauhid : SoftwareEngineer
 
 ## 🤝 Let's Connect
 
-I'm open to **.NET and Full Stack roles**. Check out my [portfolio](https://tauhidj.github.io/Portfolio3/), find me on [LinkedIn](https://www.linkedin.com/in/tauhid-h-761618130), or email **tauhidjafri21@gmail.com**.
+<p align="center">
+  <b>Open to .NET and Full Stack Developer opportunities</b>
+</p>
+
+<p align="center">
+  <a href="https://tauhidj.github.io/Portfolio3/"><img src="https://img.shields.io/badge/PORTFOLIO-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/tauhid-h-761618130"><img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:tauhidjafri21@gmail.com"><img src="https://img.shields.io/badge/EMAIL%20ME-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0ea5e9,100:7c3aed&section=footer" alt="footer" />
