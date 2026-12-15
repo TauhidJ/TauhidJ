@@ -230,27 +230,18 @@ public class Tauhid : SoftwareEngineer
 ---
 
 ## 🤝 Let's Connect
-
+ 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1500&color=06B6D4&center=true&vCenter=true&width=600&lines=Build+something+great+together+%F0%9F%9A%80;Open+to+.NET+%2F+Full+Stack+roles" alt="Let's connect" />
+  <b>Open to .NET and Full Stack Developer opportunities</b><br>
+  <sub>Have an idea, a role or just want to talk code? Drop me a message 🚀</sub>
 </p>
-
-<table align="center">
-  <tr>
-    <td align="center" width="200">
-      <a href="https://tauhidj.github.io/Portfolio3/"><img src="https://img.shields.io/badge/-Portfolio-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-    </td>
-    <td align="center" width="200">
-      <a href="https://www.linkedin.com/in/tauhid-h-761618130"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    </td>
-    <td align="center" width="200">
-      <a href="mailto:tauhidjafri21@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    </td>
-  </tr>
-</table>
-
-<p align="center">📫 tauhidjafri21@gmail.com</p>
-
+ 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:06b6d4,100:10b981&section=footer" alt="footer" />
+  <a href="https://tauhidj.github.io/Portfolio3/"><img src="https://img.shields.io/badge/PORTFOLIO-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/tauhid-h-761618130"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:tauhidjafri21@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+ 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:06b6d4,100:10b981&section=footer&text=Thanks%20for%20visiting&fontSize=24&fontColor=ffffff&fontAlignY=68&animation=twinkling" alt="footer" />
 </p>
