@@ -214,18 +214,7 @@ public class Tauhid : SoftwareEngineer
   <a href="https://github.com/TauhidJ?tab=repositories"><img src="https://img.shields.io/badge/ALL%20REPOSITORIES-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" /></a>
 </p>
 
-------------|----------|
-| [Portfolio3](https://github.com/TauhidJ/Portfolio3) | HTML / CSS / JS |
-| [GoogleChatViewer](https://github.com/TauhidJ/GoogleChatViewer) | C# |
-| [TypingTestApp](https://github.com/TauhidJ/TypingTestApp) | JavaScript |
-| [ServiceHelper](https://github.com/TauhidJ/ServiceHelper) | C# |
-| [RegistrationService](https://github.com/TauhidJ/RegistrationService) | C# |
-| [RegistrationChatBot](https://github.com/TauhidJ/RegistrationChatBot) | HTML |
-| [SignalRApi1](https://github.com/TauhidJ/SignalRApi1) | C# |
-| [ApiFileUpload](https://github.com/TauhidJ/ApiFileUpload) | C# |
-| [TauhidSampleCoreApi](https://github.com/TauhidJ/TauhidSampleCoreApi) | C# |
 
----
 
 ## 📊 GitHub Stats
 
